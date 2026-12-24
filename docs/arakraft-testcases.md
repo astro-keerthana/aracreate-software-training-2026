@@ -31,8 +31,8 @@ Even when click the "Arrow" in the picture, it takes to WhatsApp, instead of tha
 Both are making me to open via Web - not via App
 And when I reached to the WhatsApp web, it says "The number is not in your contact" and did not open the chat.
 
-## Our CNC work
+## Test case ID: 008 - Our CNC work
 When click the image nothing happened. As a user, atleast tryna view zoomed image.
 
-## Explore photo frames
+## Test Case ID: 009 - Explore photo frames
 I expect when I click it will go and show some images but it's scrolling towards the same page over and over again.
